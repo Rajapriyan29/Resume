@@ -1,0 +1,123 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.header{
+    padding:35px;
+    background-color:beige;
+    justify-content: space-between;
+    align-items:center;
+    display:flex;
+}
+.navbar{
+    font-size:larger;
+    display: flex;     /* Force flex */
+    gap: 30px;
+}
+.navbar a{
+    color:rgb(5, 75, 136);
+    float:flex;
+    text-decoration:dotted;
+}
+.background {
+    background: url("welcome-banner.jpeg");
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 100vh;        
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.background h2{
+    font-size:50px;
+    color:black;
+}
+.me h1{
+    text-align:center;
+}
+.Para {
+    display:flex;
+    text-align:flex-start;
+}
+.Para p{
+    width: 500px;          
+    font-size: 18px;
+    line-height: 2;
+    margin-left:250px;
+}
+.image{
+    width:500px;
+    height:auto;
+    margin-left:auto;
+    
+}
+.image img{
+    width:500px;
+    height:auto;
+}
+.Education h1{
+    text-align:center;
+}
+.det{
+    display:flex;
+}
+.det p{
+    font-size:25px;
+    margin-left: 25px;
+    text-align: left;
+    color: #222;
+}
+.sclimage{
+    height:auto;
+    background:left;
+    margin-left:auto;
+    display:block;
+}
+.sclimage img{
+    width:350px;
+    height:auto;
+}
+.clgdet {
+    display: flex;  
+}           
+
+.clgdet p {
+    font-size:25px;
+    margin-left: 25px;
+    text-align: left;
+    color: #222;
+}
+.clgimage {
+    width:600px;
+    height:400px;
+    margin-left:auto;
+}
+.clgimage img{
+    width:550px;
+    height:auto;
+}
+.skill h1{
+    text-align:center;
+    font-size:45px;
+}
+.skillpara {
+    list-style: none;
+    text-align: center;
+}
+.skillpara li {
+    font-size: 25px;
+    line-height: 2;
+}
+footer {
+    background-color: rgb(215, 13, 215);
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+}
+footer p {
+    font-size: 16px;
+    color: #0b0b0b;
+    margin-bottom: 10px;
+}
